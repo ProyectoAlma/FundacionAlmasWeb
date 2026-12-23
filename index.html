@@ -222,6 +222,10 @@ footer .fbot a{color:var(--cream)}
   .nav>.btn{display:none}
   .burger{display:flex}
 }
+/* VIDEO GRACIAS 2026 */
+.hero-video{position:relative;background:var(--bordo-deep);padding-top:76px;line-height:0}
+.hero-video video{display:block;width:100%;height:auto;max-height:calc(100svh - 76px);aspect-ratio:16/9;object-fit:contain;margin:0 auto;background:var(--bordo-deep)}
+@media(max-width:640px){.hero-video{padding-top:64px}}
 @media(max-width:640px){
   .wrap{padding:0 20px}
   .strip .wrap{grid-template-columns:1fr;gap:0}
@@ -263,6 +267,14 @@ footer .fbot a{color:var(--cream)}
   <a href="#rene">Universo René</a>
   <a class="btn btn-light" href="#ayudar">Quiero ayudar</a>
 </div>
+
+<!-- VIDEO GRACIAS 2026 -->
+<section class="hero-video" id="gracias-2026" aria-label="Video: Gracias, 2026">
+  <video autoplay muted loop playsinline preload="metadata" poster="media/gracias-2026-poster.jpg">
+    <source src="media/gracias-2026-720.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="media/gracias-2026.mp4" type="video/mp4">
+  </video>
+</section>
 
 <!-- HERO -->
 <section class="hero" id="inicio">
